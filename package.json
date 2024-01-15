@@ -4,10 +4,9 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
-    "start": "node dist/index.js",
-    "build":"tsc"
-
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/index.ts",
+    "start": "node init && node dist/index.js",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "@types/express": "^4.17.17",
@@ -20,6 +19,7 @@
     "graphql": "^16.8.0",
     "graphql-ws": "^5.14.0",
     "mailparser": "^3.6.5",
+    "node-fetch": "^3.3.2",
     "node-imap": "^0.9.6",
     "nodemon": "^3.0.1",
     "typescript": "^5.2.2",
